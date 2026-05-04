@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cart</title>
+    <link rel="stylesheet" href="./style/homepage.css">
+</head>
+<body>
+     <!-- Nav bar code -->
+    <nav class="navbarContainer">
+        <div class="logo">Electronics</div>
+        <div class="menu-items">
+            <a href="./Home.html">Home</a>
+            <div class="dropdown">
+                <div class="dropdown-content">
+                    <a href="#" onClick="searchcategory('Mobile')">Mobile</a>
+                    <a href="#" onClick="searchcategory('Laptops')">Laptops</a>
+                    <a href="#" onClick="searchcategory('Watches')">Watches</a>
+                </div>
+            </div>
+            <a href="./About">About</a>
+        </div>
+        <div class="searchBox" >
+            <input type="search" name="search" id="search" onkeyup="searchfilter()" placeholder="search a product ....." >
+        </div>
+        <div class="nav-right">
+            <img src="" alt="profile" id="ProfileImage">
+            <a href="./wishlist.html">Whishlist❤️ </a>
+            <a href="./Cart.html">Cart 🛒</a>
+        </div>
+    </nav>
+
+    <section id="product-container">
+         
+    </section>
+
+    <section class="cartsummery">
+        <h2 id="total"></h2>
+        <button onclick="clearCart()"> Clear cart</button>
+        <button onclick="checkout()">Checkout</button>
+    </section>
+
+</body>
+<script src="./script/cart.js"></script>
+</html>

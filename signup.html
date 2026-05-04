@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style/signup.css">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #74ABE2, #5563DE);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        form {
+            width: 100%;
+            max-width: 400px;
+        }
+
+        fieldset {
+            background: #fff;
+            border: none;
+            border-radius: 12px;
+            padding: 25px 20px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+        }
+
+        .form-title {
+            text-align: center;
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 4px;
+            font-weight: 500;
+            color: #333;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 12px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            font-size: 1em;
+            cursor: pointer;
+            background: #5563DE;
+            color: #fff;
+            margin-right: 8px;
+        }
+    </style>
+</head>
+
+<body>
+    <form action="">
+        <fieldset>
+            <h2 class="form-title">SignUp Form</h2>
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" placeholder="Enter the user name ">
+            <br><br>
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Enter the password ">
+            <br><br>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter the email ">
+            <br><br>
+            <label for="Age">Age</label>
+            <input type="number" id="Age" name="Age" placeholder="Enter the Age ">
+            <br><br>
+            <label for="dob">Dob</label>
+            <input type="date" id="dob" name="dob" placeholder="Enter the dob ">
+            <br><br>
+            <label for="imageurl">ImageURL</label>
+            <input type="url" id="imageurl" name="imageurl" placeholder="Enter the imageurl ">
+            <br><br>
+            <button>Submit</button>
+            <button>Reset</button>
+
+        </fieldset>
+    </form>
+</body>
+<script src="./script/signup.js"></script>
+
+</html>
